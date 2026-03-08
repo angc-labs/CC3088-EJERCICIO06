@@ -54,3 +54,5 @@ psql -U <user> -f parte3.sql
 
 ### Parte 3: diagrama ER
 
+<img width="4471" height="2082" alt="image" src="https://github.com/user-attachments/assets/45353134-b3f9-4834-aafe-5d77e17859d9" />
+
